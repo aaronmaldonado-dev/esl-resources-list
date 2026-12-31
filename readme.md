@@ -19,6 +19,7 @@ A list of free and paid resources for English-language learners.
 ## Apps
 - [Duolingo](https://www.duolingo.com/)
 - [Toucan](https://jointoucan.com/)
+- [Lingo Arena](https://lingo-arena.com/)
 
 ## Platforms
 - [italki](https://www.italki.com/)
